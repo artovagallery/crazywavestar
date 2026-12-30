@@ -24,8 +24,10 @@ window.CW_DATA = {
   ],
   "links": {
     "facebook": "",
-    "whatsapp": "",
+    "instagram": "",
     "tiktok": "",
+    "whatsapp": "",
+    "page": "",
     "review": ""
   },
   "copy": {
@@ -48,39 +50,53 @@ window.CW_DATA = {
       "closing": "Tell us the day you want to go. We'll take care of the rest.",
       "trips": [
         {
+          "key": "parasailing",
           "name": "Parasailing",
           "price": "$25",
-          "detail": "A shot of adrenaline and new emotions: fly above the lagoon and see Hurghada from the sky."
+          "detail": "A shot of adrenaline and new emotions: fly above the lagoon and see Hurghada from the sky.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["parasailing"]}
         },
         {
+          "key": "dolphin_house",
           "name": "Dolphin House",
           "price": "$33",
-          "detail": "A boat trip to the dolphin reef: a school of wild dolphins and a swim with them. Lunch, drinks, mask and fins on board."
+          "detail": "A boat trip to the dolphin reef: a school of wild dolphins and a swim with them. Lunch, drinks, mask and fins on board.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["dolphin_house"]}
         },
         {
+          "key": "batiscaf",
           "name": "Submarine Batiscaf",
           "price": "$22",
-          "detail": "The perfect trip for those who do not dive: a descent to 22 m with a glass view of the reef. No swimming needed."
+          "detail": "The perfect trip for those who do not dive: a descent to 22 m with a glass view of the reef. No swimming needed.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["batiscaf"]}
         },
         {
+          "key": "mini",
           "name": "Mini Liveaboard",
           "price": "$60",
-          "detail": "Mini safari aboard a liveaboard yacht: days at sea with diving and snorkelling. Programme and schedule on request."
+          "detail": "Mini safari aboard a liveaboard yacht: days at sea with diving and snorkelling. Programme and schedule on request.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["mini"]}
         },
         {
+          "key": "paradise",
           "name": "Paradise Island",
           "price": "$75",
-          "detail": "A full day on Paradise Island: snorkelling on the reefs, drinks and lunch on the island."
+          "detail": "A full day on Paradise Island: snorkelling on the reefs, drinks and lunch on the island.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["paradise"]}
         },
         {
+          "key": "dolphin_show",
           "name": "Dolphin Show",
           "price": "$35",
-          "detail": "A 1.5-hour show with dolphins and sea lions; there is the chance to swim with the dolphins."
+          "detail": "A 1.5-hour show with dolphins and sea lions; there is the chance to swim with the dolphins.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["dolphin_show"]}
         },
         {
+          "key": "fishing",
           "name": "Fishing",
           "price": "$45",
-          "detail": "Fishing gear, life jackets, mask and fins, and lunch on the boat are included."
+          "detail": "Fishing gear, life jackets, mask and fins, and lunch on the boat are included.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["fishing"]}
         }
       ],
       "yacht": {
@@ -89,7 +105,13 @@ window.CW_DATA = {
         "detail": "The whole yacht for your group: your route, your timing, your menu. Ask for availability and a programme."
       },
       "langEn": "English",
+      "scan": "Scan for this brochure in six languages",
       "welcome": "There's a whole world under the water. Come and find it.",
+      "clubText": [
+        "Crazy Waves Star Diving Club runs daily boat trips from Hurghada: snorkelling and diving on the reefs, the dolphin house, the islands, the submarine and fishing.",
+        "The club takes care of the boat, the gear and the day on the water, so you only have to turn up. Families, couples and groups are all welcome.",
+        "Ask at reception for today's departure times, what each trip includes and whether you need to bring anything with you."
+      ],
       "clubTitle": "Your crew in Hurghada",
       "nav": {
         "languages": "Languages",
@@ -99,11 +121,24 @@ window.CW_DATA = {
         "hint": "Swipe the page or use the arrows"
       },
       "links": {
-        "facebook": "Facebook",
-        "whatsapp": "WhatsApp",
-        "tiktok": "TikTok",
-        "review": "Google review"
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "tiktok": "TikTok",
+      "whatsapp": "WhatsApp",
+      "page": "Our page",
+      "review": "Google review",
+    },
+        "tripLabels": {
+        "duration": "Duration",
+        "depart": "Departure",
+        "return": "Return",
+        "included": "What is included",
+        "notIncluded": "Not included",
+        "details": "Trip details",
+        "back": "Back",
+        "toAdd": "to be added"
       },
+
       "code": "en"
     },
     "ru": {
@@ -125,39 +160,53 @@ window.CW_DATA = {
       "closing": "Скажите, какой день вам подходит, — остальное мы возьмём на себя.",
       "trips": [
         {
+          "key": "parasailing",
           "name": "Парасейлинг",
           "price": "$25",
-          "detail": "Порция адреналина и новые эмоции: полёт над лагуной, Хургада с высоты птичьего полёта."
+          "detail": "Порция адреналина и новые эмоции: полёт над лагуной, Хургада с высоты птичьего полёта.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["parasailing"]}
         },
         {
+          "key": "dolphin_house",
           "name": "Дом дельфинов",
           "price": "$33",
-          "detail": "Морская прогулка к рифу дельфинов: стая дельфинов и купание с ними. Обед, напитки, маска и ласты на борту."
+          "detail": "Морская прогулка к рифу дельфинов: стая дельфинов и купание с ними. Обед, напитки, маска и ласты на борту.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["dolphin_house"]}
         },
         {
+          "key": "batiscaf",
           "name": "Субмарина «Батискаф»",
           "price": "$22",
-          "detail": "Идеальный вариант для тех, кто не ныряет: спуск на 22 м и панорамные окна на риф. Плавать не нужно."
+          "detail": "Идеальный вариант для тех, кто не ныряет: спуск на 22 м и панорамные окна на риф. Плавать не нужно.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["batiscaf"]}
         },
         {
+          "key": "mini",
           "name": "Мини-сафари",
           "price": "$60",
-          "detail": "Мини-сафари на яхте-лайвборде: дни в море, дайвинг и сноркелинг. Программа и расписание по запросу."
+          "detail": "Мини-сафари на яхте-лайвборде: дни в море, дайвинг и сноркелинг. Программа и расписание по запросу.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["mini"]}
         },
         {
+          "key": "paradise",
           "name": "Остров Рай",
           "price": "$75",
-          "detail": "Целый день на острове Рай: сноркелинг на рифах, напитки и обед на острове."
+          "detail": "Целый день на острове Рай: сноркелинг на рифах, напитки и обед на острове.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["paradise"]}
         },
         {
+          "key": "dolphin_show",
           "name": "Шоу дельфинов",
           "price": "$35",
-          "detail": "Шоу с дельфинами и морскими львами, полтора часа; есть возможность поплавать с дельфинами."
+          "detail": "Шоу с дельфинами и морскими львами, полтора часа; есть возможность поплавать с дельфинами.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["dolphin_show"]}
         },
         {
+          "key": "fishing",
           "name": "Рыбалка",
           "price": "$45",
-          "detail": "Снасти, спасательные жилеты, маска и ласты, обед на борту включены."
+          "detail": "Снасти, спасательные жилеты, маска и ласты, обед на борту включены.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["fishing"]}
         }
       ],
       "yacht": {
@@ -166,7 +215,13 @@ window.CW_DATA = {
         "detail": "Вся яхта для вашей группы: ваш маршрут, ваше время, ваше меню. Спросите о наличии и программе."
       },
       "langEn": "Russian",
+      "scan": "Сканируйте, чтобы открыть брошюру на шести языках",
       "welcome": "Под водой целый мир. Приходите его найти.",
+      "clubText": [
+        "Crazy Waves Star Diving Club проводит ежедневные морские прогулки из Хургады: снорклинг и дайвинг на рифах, Дом дельфинов, острова, подводная лодка и рыбалка.",
+        "Клуб берёт на себя катер, снаряжение и весь день на воде, вам остаётся только прийти. Семьи, пары и группы всегда желанные гости.",
+        "Спросите на ресепшене время сегодняшних выходов, что входит в каждую поездку и нужно ли что-то взять с собой."
+      ],
       "clubTitle": "Ваша команда в Хургаде",
       "nav": {
         "languages": "Языки",
@@ -176,11 +231,24 @@ window.CW_DATA = {
         "hint": "Листайте страницу или используйте стрелки"
       },
       "links": {
-        "facebook": "Facebook",
-        "whatsapp": "WhatsApp",
-        "tiktok": "TikTok",
-        "review": "Отзыв в Google"
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "tiktok": "TikTok",
+      "whatsapp": "WhatsApp",
+      "page": "Наша страница",
+      "review": "Отзыв в Google",
+    },
+        "tripLabels": {
+        "duration": "Длительность",
+        "depart": "Отправление",
+        "return": "Возвращение",
+        "included": "Что включено",
+        "notIncluded": "Не включено",
+        "details": "О поездке",
+        "back": "Назад",
+        "toAdd": "будет добавлено"
       },
+
       "code": "ru"
     },
     "ar": {
@@ -202,39 +270,53 @@ window.CW_DATA = {
       "closing": "قل لنا اليوم الذي يناسبك، ونتولى الباقي.",
       "trips": [
         {
+          "key": "parasailing",
           "name": "الباراسيلينج",
           "price": "$25",
-          "detail": "جرعة أدرينالين ومشاعر جديدة: طر فوق البحيرة وشاهد الغردقة من السماء."
+          "detail": "جرعة أدرينالين ومشاعر جديدة: طر فوق البحيرة وشاهد الغردقة من السماء.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["parasailing"]}
         },
         {
+          "key": "dolphin_house",
           "name": "بيت الدلافين",
           "price": "$33",
-          "detail": "رحلة بالقارب إلى شعاب الدلافين: سرب من الدلافين البرية والسباحة معها. الغداء والمشروبات والقناع والزعانف على متن القارب."
+          "detail": "رحلة بالقارب إلى شعاب الدلافين: سرب من الدلافين البرية والسباحة معها. الغداء والمشروبات والقناع والزعانف على متن القارب.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["dolphin_house"]}
         },
         {
+          "key": "batiscaf",
           "name": "غواصة باتيسكاف",
           "price": "$22",
-          "detail": "الرحلة المثالية لمن لا يغوص: نزول إلى 22 مترًا مع نوافذ زجاجية على الشعاب. لا حاجة للسباحة."
+          "detail": "الرحلة المثالية لمن لا يغوص: نزول إلى 22 مترًا مع نوافذ زجاجية على الشعاب. لا حاجة للسباحة.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["batiscaf"]}
         },
         {
+          "key": "mini",
           "name": "ميني سفاري",
           "price": "$60",
-          "detail": "سفاري صغير على يخت إقامة: أيام في البحر مع الغوص والسنوركلينج. البرنامج والمواعيد عند الطلب."
+          "detail": "سفاري صغير على يخت إقامة: أيام في البحر مع الغوص والسنوركلينج. البرنامج والمواعيد عند الطلب.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["mini"]}
         },
         {
+          "key": "paradise",
           "name": "جزيرة الفردوس",
           "price": "$75",
-          "detail": "يوم كامل في جزيرة الفردوس: سنوركلينج على الشعاب، مشروبات وغداء على الجزيرة."
+          "detail": "يوم كامل في جزيرة الفردوس: سنوركلينج على الشعاب، مشروبات وغداء على الجزيرة.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["paradise"]}
         },
         {
+          "key": "dolphin_show",
           "name": "عرض الدلافين",
           "price": "$35",
-          "detail": "عرض مدته ساعة ونصف مع الدلافين وأسود البحر، مع إمكانية السباحة مع الدلافين."
+          "detail": "عرض مدته ساعة ونصف مع الدلافين وأسود البحر، مع إمكانية السباحة مع الدلافين.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["dolphin_show"]}
         },
         {
+          "key": "fishing",
           "name": "الصيد",
           "price": "$45",
-          "detail": "أدوات الصيد وسترات النجاة والقناع والزعانف والغداء على القارب مشمولة."
+          "detail": "أدوات الصيد وسترات النجاة والقناع والزعانف والغداء على القارب مشمولة.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["fishing"]}
         }
       ],
       "yacht": {
@@ -243,7 +325,13 @@ window.CW_DATA = {
         "detail": "اليخت بالكامل لمجموعتك: خط السير والمواعيد وقائمة الطعام كما تحب. اسأل عن الإتاحة والبرنامج."
       },
       "langEn": "Arabic",
+      "scan": "امسح الكود لفتح البروشور بست لغات",
       "welcome": "تحت الماء عالم كامل. تعال اكتشفه.",
+      "clubText": [
+        "نادي كريزي ويفز ستار ينظّم رحلات بحرية يومية من الغردقة: سنوركلينج وغوص على الشعاب، وبيت الدلافين، والجزر، والغواصة، والصيد.",
+        "النادي يتولّى القارب والمعدات واليوم كله على الماء، فكل ما عليك أن تحضر. العائلات والأزواج والمجموعات كلهم مرحّب بهم.",
+        "اسأل في الاستقبال عن مواعيد رحلات اليوم، وما يشمله كل برنامج، وهل تحتاج أن تحضر شيئًا معك."
+      ],
       "clubTitle": "طاقمك في الغردقة",
       "nav": {
         "languages": "اللغات",
@@ -253,11 +341,24 @@ window.CW_DATA = {
         "hint": "اسحب الصفحة أو استخدم الأسهم"
       },
       "links": {
-        "facebook": "فيسبوك",
-        "whatsapp": "واتساب",
-        "tiktok": "تيك توك",
-        "review": "تقييم على Google"
+      "facebook": "فيسبوك",
+      "instagram": "إنستجرام",
+      "tiktok": "تيك توك",
+      "whatsapp": "واتساب",
+      "page": "صفحتنا",
+      "review": "تقييم على Google",
+    },
+        "tripLabels": {
+        "duration": "المدة",
+        "depart": "الانطلاق",
+        "return": "العودة",
+        "included": "يشمل",
+        "notIncluded": "لا يشمل",
+        "details": "تفاصيل الرحلة",
+        "back": "رجوع",
+        "toAdd": "سيتم إضافته"
       },
+
       "code": "ar"
     },
     "de": {
@@ -279,39 +380,53 @@ window.CW_DATA = {
       "closing": "Sag uns, wann du fahren willst – um den Rest kümmern wir uns.",
       "trips": [
         {
+          "key": "parasailing",
           "name": "Parasailing",
           "price": "$25",
-          "detail": "Ein Adrenalinschub und neue Gefühle: Fliegen über die Lagune, Hurghada von oben."
+          "detail": "Ein Adrenalinschub und neue Gefühle: Fliegen über die Lagune, Hurghada von oben.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["parasailing"]}
         },
         {
+          "key": "dolphin_house",
           "name": "Delfin-Haus",
           "price": "$33",
-          "detail": "Bootstour zum Delfinriff: ein Schwarm wilder Delfine und Schwimmen mit ihnen. Mittagessen, Getränke, Maske und Flossen an Bord."
+          "detail": "Bootstour zum Delfinriff: ein Schwarm wilder Delfine und Schwimmen mit ihnen. Mittagessen, Getränke, Maske und Flossen an Bord.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["dolphin_house"]}
         },
         {
+          "key": "batiscaf",
           "name": "U-Boot Batiscaf",
           "price": "$22",
-          "detail": "Der perfekte Ausflug für alle, die nicht tauchen: hinab auf 22 m mit Glasblick auf das Riff. Schwimmen ist nicht nötig."
+          "detail": "Der perfekte Ausflug für alle, die nicht tauchen: hinab auf 22 m mit Glasblick auf das Riff. Schwimmen ist nicht nötig.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["batiscaf"]}
         },
         {
+          "key": "mini",
           "name": "Mini-Liveaboard",
           "price": "$60",
-          "detail": "Mini-Safari auf einer Liveaboard-Yacht: Tage auf See mit Tauchen und Schnorcheln. Programm und Termine auf Anfrage."
+          "detail": "Mini-Safari auf einer Liveaboard-Yacht: Tage auf See mit Tauchen und Schnorcheln. Programm und Termine auf Anfrage.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["mini"]}
         },
         {
+          "key": "paradise",
           "name": "Paradiesinsel",
           "price": "$75",
-          "detail": "Ein ganzer Tag auf Paradise Island: Schnorcheln am Riff, Getränke und Mittagessen auf der Insel."
+          "detail": "Ein ganzer Tag auf Paradise Island: Schnorcheln am Riff, Getränke und Mittagessen auf der Insel.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["paradise"]}
         },
         {
+          "key": "dolphin_show",
           "name": "Delfinshow",
           "price": "$35",
-          "detail": "Eine 1,5-stündige Show mit Delfinen und Seelöwen; Schwimmen mit Delfinen ist möglich."
+          "detail": "Eine 1,5-stündige Show mit Delfinen und Seelöwen; Schwimmen mit Delfinen ist möglich.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["dolphin_show"]}
         },
         {
+          "key": "fishing",
           "name": "Angeln",
           "price": "$45",
-          "detail": "Angelausrüstung, Rettungswesten, Maske und Flossen sowie Mittagessen an Bord sind inklusive."
+          "detail": "Angelausrüstung, Rettungswesten, Maske und Flossen sowie Mittagessen an Bord sind inklusive.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["fishing"]}
         }
       ],
       "yacht": {
@@ -320,7 +435,13 @@ window.CW_DATA = {
         "detail": "Die ganze Yacht für Ihre Gruppe: Ihre Route, Ihre Zeiten, Ihr Menü. Fragen Sie nach Verfügbarkeit und Programm."
       },
       "langEn": "German",
+      "scan": "Scannen und die Broschüre in sechs Sprachen öffnen",
       "welcome": "Unter Wasser liegt eine ganze Welt. Komm und finde sie.",
+      "clubText": [
+        "Der Crazy Waves Star Diving Club fährt täglich von Hurghada hinaus: Schnorcheln und Tauchen an den Riffen, das Delfinhaus, die Inseln, das U-Boot und Angeln.",
+        "Der Club kümmert sich um das Boot, die Ausrüstung und den ganzen Tag auf dem Wasser, du musst nur kommen. Familien, Paare und Gruppen sind alle willkommen.",
+        "Fragen Sie an der Rezeption nach den heutigen Abfahrtszeiten, was in jeder Tour enthalten ist und ob Sie etwas mitbringen sollten."
+      ],
       "clubTitle": "Deine Crew in Hurghada",
       "nav": {
         "languages": "Sprachen",
@@ -330,11 +451,24 @@ window.CW_DATA = {
         "hint": "Seite wischen oder die Pfeile benutzen"
       },
       "links": {
-        "facebook": "Facebook",
-        "whatsapp": "WhatsApp",
-        "tiktok": "TikTok",
-        "review": "Google-Bewertung"
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "tiktok": "TikTok",
+      "whatsapp": "WhatsApp",
+      "page": "Unsere Seite",
+      "review": "Google-Bewertung",
+    },
+        "tripLabels": {
+        "duration": "Dauer",
+        "depart": "Abfahrt",
+        "return": "Rückkehr",
+        "included": "Inklusive",
+        "notIncluded": "Nicht inklusive",
+        "details": "Details zur Tour",
+        "back": "Zurück",
+        "toAdd": "wird ergänzt"
       },
+
       "code": "de"
     },
     "fr": {
@@ -356,39 +490,53 @@ window.CW_DATA = {
       "closing": "Dites-nous quel jour vous convient, nous nous occupons du reste.",
       "trips": [
         {
+          "key": "parasailing",
           "name": "Parachute ascensionnel",
           "price": "$25",
-          "detail": "Une dose d’adrénaline et de nouvelles sensations : vol au-dessus du lagon, Hurghada vue du ciel."
+          "detail": "Une dose d’adrénaline et de nouvelles sensations : vol au-dessus du lagon, Hurghada vue du ciel.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["parasailing"]}
         },
         {
+          "key": "dolphin_house",
           "name": "Maison des dauphins",
           "price": "$33",
-          "detail": "Sortie en bateau vers le récif des dauphins : un banc de dauphins sauvages et baignade avec eux. Déjeuner, boissons, masque et palmes à bord."
+          "detail": "Sortie en bateau vers le récif des dauphins : un banc de dauphins sauvages et baignade avec eux. Déjeuner, boissons, masque et palmes à bord.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["dolphin_house"]}
         },
         {
+          "key": "batiscaf",
           "name": "Sous-marin Batiscaf",
           "price": "$22",
-          "detail": "Le voyage parfait pour ceux qui ne plongent pas : descente à 22 m avec vue vitrée sur le récif. Pas besoin de nager."
+          "detail": "Le voyage parfait pour ceux qui ne plongent pas : descente à 22 m avec vue vitrée sur le récif. Pas besoin de nager.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["batiscaf"]}
         },
         {
+          "key": "mini",
           "name": "Mini liveaboard",
           "price": "$60",
-          "detail": "Mini-safari à bord d’un yacht liveaboard : des journées en mer avec plongée et snorkeling. Programme et dates sur demande."
+          "detail": "Mini-safari à bord d’un yacht liveaboard : des journées en mer avec plongée et snorkeling. Programme et dates sur demande.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["mini"]}
         },
         {
+          "key": "paradise",
           "name": "Île du Paradis",
           "price": "$75",
-          "detail": "Une journée entière à Paradise Island : snorkeling sur les récifs, boissons et déjeuner sur l’île."
+          "detail": "Une journée entière à Paradise Island : snorkeling sur les récifs, boissons et déjeuner sur l’île.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["paradise"]}
         },
         {
+          "key": "dolphin_show",
           "name": "Spectacle de dauphins",
           "price": "$35",
-          "detail": "Un spectacle d’une heure et demie avec dauphins et otaries ; possibilité de nager avec les dauphins."
+          "detail": "Un spectacle d’une heure et demie avec dauphins et otaries ; possibilité de nager avec les dauphins.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["dolphin_show"]}
         },
         {
+          "key": "fishing",
           "name": "Pêche",
           "price": "$45",
-          "detail": "Matériel de pêche, gilets de sauvetage, masque et palmes, et déjeuner à bord inclus."
+          "detail": "Matériel de pêche, gilets de sauvetage, masque et palmes, et déjeuner à bord inclus.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["fishing"]}
         }
       ],
       "yacht": {
@@ -397,7 +545,13 @@ window.CW_DATA = {
         "detail": "Le yacht entier pour votre groupe : votre itinéraire, vos horaires, votre menu. Demandez disponibilité et programme."
       },
       "langEn": "French",
+      "scan": "Scannez pour ouvrir la brochure en six langues",
       "welcome": "Sous l'eau, tout un monde. Venez le découvrir.",
+      "clubText": [
+        "Le Crazy Waves Star Diving Club propose des sorties en mer tous les jours depuis Hurghada : snorkeling et plongée sur les récifs, la maison des dauphins, les îles, le sous-marin et la pêche.",
+        "Le club s'occupe du bateau, du matériel et de toute la journée sur l'eau : vous n'avez qu'à venir. Les familles, les couples et les groupes sont les bienvenus.",
+        "Demandez à la réception les horaires de départ du jour, ce que comprend chaque sortie et s'il faut apporter quelque chose."
+      ],
       "clubTitle": "Votre équipe à Hurghada",
       "nav": {
         "languages": "Langues",
@@ -407,11 +561,24 @@ window.CW_DATA = {
         "hint": "Faites glisser la page ou utilisez les flèches"
       },
       "links": {
-        "facebook": "Facebook",
-        "whatsapp": "WhatsApp",
-        "tiktok": "TikTok",
-        "review": "Avis Google"
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "tiktok": "TikTok",
+      "whatsapp": "WhatsApp",
+      "page": "Notre page",
+      "review": "Avis Google",
+    },
+        "tripLabels": {
+        "duration": "Durée",
+        "depart": "Départ",
+        "return": "Retour",
+        "included": "Inclus",
+        "notIncluded": "Non inclus",
+        "details": "Détails de la sortie",
+        "back": "Retour",
+        "toAdd": "à ajouter"
       },
+
       "code": "fr"
     },
     "it": {
@@ -433,39 +600,53 @@ window.CW_DATA = {
       "closing": "Dicci quale giorno preferisci, al resto pensiamo noi.",
       "trips": [
         {
+          "key": "parasailing",
           "name": "Parasailing",
           "price": "$25",
-          "detail": "Una scarica di adrenalina e nuove emozioni: volo sopra la laguna, Hurghada vista dal cielo."
+          "detail": "Una scarica di adrenalina e nuove emozioni: volo sopra la laguna, Hurghada vista dal cielo.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["parasailing"]}
         },
         {
+          "key": "dolphin_house",
           "name": "Casa dei delfini",
           "price": "$33",
-          "detail": "Gita in barca al reef dei delfini: un branco di delfini selvatici e bagno con loro. Pranzo, bevande, maschera e pinne a bordo."
+          "detail": "Gita in barca al reef dei delfini: un branco di delfini selvatici e bagno con loro. Pranzo, bevande, maschera e pinne a bordo.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["dolphin_house"]}
         },
         {
+          "key": "batiscaf",
           "name": "Sottomarino Batiscaf",
           "price": "$22",
-          "detail": "Il viaggio perfetto per chi non si immerge: discesa a 22 m con vista vetrata sul reef. Non serve saper nuotare."
+          "detail": "Il viaggio perfetto per chi non si immerge: discesa a 22 m con vista vetrata sul reef. Non serve saper nuotare.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["batiscaf"]}
         },
         {
+          "key": "mini",
           "name": "Mini liveaboard",
           "price": "$60",
-          "detail": "Mini safari a bordo di uno yacht liveaboard: giornate in mare con immersioni e snorkeling. Programma e date su richiesta."
+          "detail": "Mini safari a bordo di uno yacht liveaboard: giornate in mare con immersioni e snorkeling. Programma e date su richiesta.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["mini"]}
         },
         {
+          "key": "paradise",
           "name": "Isola del Paradiso",
           "price": "$75",
-          "detail": "Una giornata intera a Paradise Island: snorkeling sui reef, bevande e pranzo sull’isola."
+          "detail": "Una giornata intera a Paradise Island: snorkeling sui reef, bevande e pranzo sull’isola.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["paradise"]}
         },
         {
+          "key": "dolphin_show",
           "name": "Spettacolo dei delfini",
           "price": "$35",
-          "detail": "Uno spettacolo di un’ora e mezza con delfini e leoni marini; c’è la possibilità di nuotare con i delfini."
+          "detail": "Uno spettacolo di un’ora e mezza con delfini e leoni marini; c’è la possibilità di nuotare con i delfini.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["dolphin_show"]}
         },
         {
+          "key": "fishing",
           "name": "Pesca",
           "price": "$45",
-          "detail": "Attrezzatura da pesca, giubbotti salvagente, maschera e pinne e pranzo a bordo inclusi."
+          "detail": "Attrezzatura da pesca, giubbotti salvagente, maschera e pinne e pranzo a bordo inclusi.",
+          "extra": {"duration":"","depart":"","return":"","included":[],"notIncluded":[],"photos":["fishing"]}
         }
       ],
       "yacht": {
@@ -474,7 +655,13 @@ window.CW_DATA = {
         "detail": "L’intero yacht per il vostro gruppo: itinerario, orari e menù a scelta. Chiedete disponibilità e programma."
       },
       "langEn": "Italian",
+      "scan": "Scansiona per aprire la brochure in sei lingue",
       "welcome": "Sott'acqua c'è un mondo intero. Vieni a scoprirlo.",
+      "clubText": [
+        "Il Crazy Waves Star Diving Club organizza uscite in mare ogni giorno da Hurghada: snorkeling e immersioni sulle barriere, la casa dei delfini, le isole, il sottomarino e la pesca.",
+        "Il club si occupa della barca, dell'attrezzatura e dell'intera giornata in acqua: devi solo presentarti. Famiglie, coppie e gruppi sono tutti benvenuti.",
+        "Chiedi alla reception gli orari di partenza di oggi, cosa include ogni uscita e se devi portare qualcosa con te."
+      ],
       "clubTitle": "Il tuo equipaggio a Hurghada",
       "nav": {
         "languages": "Lingue",
@@ -484,11 +671,24 @@ window.CW_DATA = {
         "hint": "Scorri la pagina o usa le frecce"
       },
       "links": {
-        "facebook": "Facebook",
-        "whatsapp": "WhatsApp",
-        "tiktok": "TikTok",
-        "review": "Recensione Google"
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "tiktok": "TikTok",
+      "whatsapp": "WhatsApp",
+      "page": "La nostra pagina",
+      "review": "Recensione Google",
+    },
+        "tripLabels": {
+        "duration": "Durata",
+        "depart": "Partenza",
+        "return": "Ritorno",
+        "included": "Incluso",
+        "notIncluded": "Non incluso",
+        "details": "Dettagli dell'uscita",
+        "back": "Indietro",
+        "toAdd": "da aggiungere"
       },
+
       "code": "it"
     }
   }
