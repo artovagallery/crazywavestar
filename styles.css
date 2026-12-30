@@ -670,3 +670,7 @@
 .cw-page--photo .cw-link[data-state="todo"]:hover { background: rgb(255 255 255 / 0.1); border-color: rgb(255 255 255 / 0.34); }
 .cw-page--photo .cw-link-sub { color: rgb(255 255 255 / 0.62); }
 .cw-page--photo .cw-note { color: rgb(255 255 255 / 0.66); }
+
+.cw-qrcap--rev { margin-top: 6px; font-size: 9.5px; line-height: 1.35; letter-spacing: 0.01em; color: #eaf2fb; text-transform: none; max-width: 30ch; }
+.cw-note--rev { margin-top: 10px; color: #fff; font-style: italic; }
+.cw-page--photo .cw-note--rev { color: rgb(255 255 255 / 0.86); }

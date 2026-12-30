@@ -34,6 +34,8 @@ window.CW_DATA = {
     "en": {
       "langName": "English",
       "fact": "Hurghada · Red Sea",
+"coverHead": "A day on the Red Sea, every day",
+"coverSub": "Snorkelling, diving, dolphins, islands and fishing from Hurghada.",
       "intro": "Eight boat trips, every day, run by the club. Prices are in US dollars per person.",
       "s1": "Above and below the water",
       "s2": "Islands and days at sea",
@@ -106,6 +108,7 @@ window.CW_DATA = {
       },
       "langEn": "English",
       "scan": "Scan for this brochure in six languages",
+"reviewLine": "Your words matter. One line from you makes someone else's day.",
       "welcome": "There's a whole world under the water. Come and find it.",
       "clubText": [
         "Crazy Waves Star Diving Club runs daily boat trips from Hurghada: snorkelling and diving on the reefs, the dolphin house, the islands, the submarine and fishing.",
@@ -144,6 +147,8 @@ window.CW_DATA = {
     "ru": {
       "langName": "Русский",
       "fact": "Хургада · Красное море",
+"coverHead": "День на Красном море, каждый день",
+"coverSub": "Снорклинг, дайвинг, дельфины, острова и рыбалка из Хургады.",
       "intro": "Восемь морских экскурсий каждый день, от клуба. Цены в долларах США за человека.",
       "s1": "Над водой и под водой",
       "s2": "Острова и дни в море",
@@ -216,6 +221,7 @@ window.CW_DATA = {
       },
       "langEn": "Russian",
       "scan": "Сканируйте, чтобы открыть брошюру на шести языках",
+"reviewLine": "Ваше мнение важно. Одна строка от вас сделает чей-то день лучше.",
       "welcome": "Под водой целый мир. Приходите его найти.",
       "clubText": [
         "Crazy Waves Star Diving Club проводит ежедневные морские прогулки из Хургады: снорклинг и дайвинг на рифах, Дом дельфинов, острова, подводная лодка и рыбалка.",
@@ -254,6 +260,8 @@ window.CW_DATA = {
     "ar": {
       "langName": "العربية",
       "fact": "الغردقة · البحر الأحمر",
+"coverHead": "يوم على البحر الأحمر، كل يوم",
+"coverSub": "سنوركلينج، غوص، دلافين، جزر وصيد من الغردقة.",
       "intro": "ثماني رحلات بحرية كل يوم من تنظيم النادي. الأسعار بالدولار الأمريكي للفرد.",
       "s1": "فوق الماء وتحته",
       "s2": "جزر وأيام في البحر",
@@ -326,6 +334,7 @@ window.CW_DATA = {
       },
       "langEn": "Arabic",
       "scan": "امسح الكود لفتح البروشور بست لغات",
+"reviewLine": "رأيك يفرق. سطر واحد منك يخلي يوم حد تاني أحلى.",
       "welcome": "تحت الماء عالم كامل. تعال اكتشفه.",
       "clubText": [
         "نادي كريزي ويفز ستار ينظّم رحلات بحرية يومية من الغردقة: سنوركلينج وغوص على الشعاب، وبيت الدلافين، والجزر، والغواصة، والصيد.",
@@ -364,6 +373,8 @@ window.CW_DATA = {
     "de": {
       "langName": "Deutsch",
       "fact": "Hurghada · Rotes Meer",
+"coverHead": "Ein Tag am Roten Meer, jeden Tag",
+"coverSub": "Schnorcheln, Tauchen, Delfine, Inseln und Angeln ab Hurghada.",
       "intro": "Acht Bootsausflüge jeden Tag, vom Club. Preise in US-Dollar pro Person.",
       "s1": "Über und unter dem Wasser",
       "s2": "Inseln und Tage auf See",
@@ -436,6 +447,7 @@ window.CW_DATA = {
       },
       "langEn": "German",
       "scan": "Scannen und die Broschüre in sechs Sprachen öffnen",
+"reviewLine": "Ihre Meinung zählt. Eine Zeile von Ihnen macht jemand anderem den Tag schöner.",
       "welcome": "Unter Wasser liegt eine ganze Welt. Komm und finde sie.",
       "clubText": [
         "Der Crazy Waves Star Diving Club fährt täglich von Hurghada hinaus: Schnorcheln und Tauchen an den Riffen, das Delfinhaus, die Inseln, das U-Boot und Angeln.",
@@ -474,6 +486,8 @@ window.CW_DATA = {
     "fr": {
       "langName": "Français",
       "fact": "Hurghada · Mer Rouge",
+"coverHead": "Une journée sur la mer Rouge, chaque jour",
+"coverSub": "Snorkeling, plongée, dauphins, îles et pêche au départ de Hurghada.",
       "intro": "Huit sorties en mer chaque jour, organisées par le club. Prix en dollars US par personne.",
       "s1": "Au-dessus et sous l'eau",
       "s2": "Îles et journées en mer",
@@ -546,6 +560,7 @@ window.CW_DATA = {
       },
       "langEn": "French",
       "scan": "Scannez pour ouvrir la brochure en six langues",
+"reviewLine": "Votre avis compte. Une ligne de vous rend la journée de quelqu'un plus belle.",
       "welcome": "Sous l'eau, tout un monde. Venez le découvrir.",
       "clubText": [
         "Le Crazy Waves Star Diving Club propose des sorties en mer tous les jours depuis Hurghada : snorkeling et plongée sur les récifs, la maison des dauphins, les îles, le sous-marin et la pêche.",
@@ -584,6 +599,8 @@ window.CW_DATA = {
     "it": {
       "langName": "Italiano",
       "fact": "Hurghada · Mar Rosso",
+"coverHead": "Un giorno sul Mar Rosso, ogni giorno",
+"coverSub": "Snorkeling, immersioni, delfini, isole e pesca da Hurghada.",
       "intro": "Otto escursioni in barca ogni giorno, organizzate dal club. Prezzi in dollari USA a persona.",
       "s1": "Sopra e sotto l'acqua",
       "s2": "Isole e giornate in mare",
@@ -656,6 +673,7 @@ window.CW_DATA = {
       },
       "langEn": "Italian",
       "scan": "Scansiona per aprire la brochure in sei lingue",
+"reviewLine": "La tua opinione conta. Una riga da te rende più bella la giornata di qualcuno.",
       "welcome": "Sott'acqua c'è un mondo intero. Vieni a scoprirlo.",
       "clubText": [
         "Il Crazy Waves Star Diving Club organizza uscite in mare ogni giorno da Hurghada: snorkeling e immersioni sulle barriere, la casa dei delfini, le isole, il sottomarino e la pesca.",

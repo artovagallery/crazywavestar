@@ -76,8 +76,8 @@
         return '<div class="cw-face">' +
             '<img class="cw-logo cw-logo--entry" src="photos/logo-raised.png" alt="' + esc(D.club.name) + '">' +
             '<p class="cw-kick">CRAZY WAVES STAR DIVING CLUB</p>' +
-            '<h1 class="cw-head">' + esc(t.welcome) + '</h1>' +
-            '<p class="cw-sub">' + esc(t.fact) + '</p>' +
+            '<h1 class="cw-head">' + esc(t.coverHead) + '</h1>' +
+            '<p class="cw-sub">' + esc(t.coverSub) + '</p>' +
             '</div>' +
             '<div class="cw-bubbles">' + bubbles + '</div>' +
             '<div class="cw-coverbot">' +
@@ -86,7 +86,8 @@
             '<div class="cw-crow"><span class="cw-bar"></span><span><span class="cw-cl">' + esc(t.address) + '</span><span class="cw-cv">' + esc(D.contact.address) + '</span></span></div>' +
             '<div class="cw-qrrow"><img class="cw-qr" src="photos/qr.png" alt="">' +
             '<div class="cw-qrside"><p class="cw-qrcap">' + esc(t.scan) + '</p>' +
-            '<a class="cw-gbtn" href="' + esc(D.links.review) + '" target="_blank" rel="noopener noreferrer"><span class="cw-gico">G</span>' + esc(t.links.review) + '</a></div></div>' +
+            '<a class="cw-gbtn" href="' + esc(D.links.review) + '" target="_blank" rel="noopener noreferrer"><span class="cw-gico">G</span>' + esc(t.links.review) + '</a>' +
+            '<p class="cw-qrcap cw-qrcap--rev">' + esc(t.reviewLine) + '</p></div></div>' +
             '</div>';
     }
 
@@ -150,8 +151,8 @@
     function coverHTML(t) {
         return '<div class="cw-page cw-cover">' +
             '<img class="cw-logo cw-logo--cover" src="photos/logo-raised.png" alt="' + esc(D.club.name) + '">' +
-            '<p class="cw-cover-line">' + esc(t.welcome) + '</p>' +
-            '<p class="cw-cover-fact">' + esc(t.fact) + '</p>' +
+            '<p class="cw-cover-line">' + esc(t.coverHead) + '</p>' +
+            '<p class="cw-cover-fact">' + esc(t.coverSub) + '</p>' +
             '<div class="cw-cover-contact">' +
             '<span>' + esc(t.phone) + ': <b><bdi>' + esc(D.contact.phone) + '</bdi></b></span>' +
             '<span>' + esc(t.whatsapp) + ': <b><bdi>' + esc(D.contact.whatsapp) + '</bdi></b></span>' +
@@ -249,6 +250,7 @@
             '<h2 class="cw-page-title">' + esc(t.clubTitle) + '</h2>' +
             '<div class="cw-blurb">' + (t.clubText || []).map(function (p) { return '<p class="cw-club-text">' + esc(p) + '</p>'; }).join('') + '</div>' +
             '<div class="cw-links">' + linksHTML(t) + '</div>' +
+            '<p class="cw-note cw-note--rev">' + esc(t.reviewLine) + '</p>' +
             '<p class="cw-note">' + esc(t.address) + ': ' + esc(D.contact.address) + '</p>' +
             '</div>';
     }
