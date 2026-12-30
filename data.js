@@ -28,7 +28,7 @@ window.CW_DATA = {
     "tiktok": "",
     "whatsapp": "",
     "page": "",
-    "review": "https://www.google.com/maps/place/Crazy+Waves+Diving+Club/@27.0220255,33.8915073,17z/data=!3m1!4b1!4m6!3m5!1s0x144d7c241a2fd909:0x3ea2e1f599235a91!8m2!3d27.0220255!4d33.8915073!16s%2Fg%2F11c55c104k"
+    "review": "https://search.google.com/local/writereview?placeid=ChIJCdkvGiR8TRQRkVojmfXhoj4"
   },
   "copy": {
     "en": {
