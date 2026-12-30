@@ -9,7 +9,7 @@ window.CW_DATA = {
     "phone": "+20 1__ ___ ____",
     "whatsapp": "+20 1__ ___ ____",
     "website": "to be added",
-    "address": "to be added"
+    "address": "2VCR+RJ6, Hurghada, Red Sea Governorate 84521"
   },
   "rtl": [
     "ar"
@@ -28,7 +28,7 @@ window.CW_DATA = {
     "tiktok": "",
     "whatsapp": "",
     "page": "",
-    "review": ""
+    "review": "https://www.google.com/maps/place/Crazy+Waves+Diving+Club/@27.0220255,33.8915073,17z/data=!3m1!4b1!4m6!3m5!1s0x144d7c241a2fd909:0x3ea2e1f599235a91!8m2!3d27.0220255!4d33.8915073!16s%2Fg%2F11c55c104k"
   },
   "copy": {
     "en": {
@@ -45,7 +45,7 @@ window.CW_DATA = {
       "address": "Address",
       "placeholderTitle": "Placeholder details",
       "toBeAdded": "to be added",
-      "placeholderNote": "Phone, WhatsApp, website and address are placeholders until the club sends them.",
+      "placeholderNote": "Phone, WhatsApp and website are placeholders until the club sends them.",
       "priceNote": "Prices in US dollars per person and subject to change. Confirm the programme and what is included when you book.",
       "closing": "Tell us the day you want to go. We'll take care of the rest.",
       "trips": [

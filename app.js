@@ -83,10 +83,10 @@
             '<div class="cw-coverbot">' +
             '<div class="cw-crow"><span class="cw-bar"></span><span><span class="cw-cl">' + esc(t.phone) + '</span><span class="cw-cv" dir="ltr"><bdi>' + esc(D.contact.phone) + '</bdi></span></span></div>' +
             '<div class="cw-crow"><span class="cw-bar"></span><span><span class="cw-cl">' + esc(t.whatsapp) + '</span><span class="cw-cv" dir="ltr"><bdi>' + esc(D.contact.whatsapp) + '</bdi></span></span></div>' +
-            '<div class="cw-crow"><span class="cw-bar"></span><span><span class="cw-cl">' + esc(t.website) + '</span><span class="cw-cv">' + esc(t.toBeAdded) + '</span></span></div>' +
+            '<div class="cw-crow"><span class="cw-bar"></span><span><span class="cw-cl">' + esc(t.address) + '</span><span class="cw-cv">' + esc(D.contact.address) + '</span></span></div>' +
             '<div class="cw-qrrow"><img class="cw-qr" src="photos/qr.png" alt="">' +
             '<div class="cw-qrside"><p class="cw-qrcap">' + esc(t.scan) + '</p>' +
-            '<span class="cw-gbtn"><span class="cw-gico">G</span>' + esc(t.links.review) + '</span></div></div>' +
+            '<a class="cw-gbtn" href="' + esc(D.links.review) + '" target="_blank" rel="noopener noreferrer"><span class="cw-gico">G</span>' + esc(t.links.review) + '</a></div></div>' +
             '</div>';
     }
 
@@ -249,7 +249,7 @@
             '<h2 class="cw-page-title">' + esc(t.clubTitle) + '</h2>' +
             '<div class="cw-blurb">' + (t.clubText || []).map(function (p) { return '<p class="cw-club-text">' + esc(p) + '</p>'; }).join('') + '</div>' +
             '<div class="cw-links">' + linksHTML(t) + '</div>' +
-            '<p class="cw-note">' + esc(t.address) + ': ' + esc(t.toBeAdded) + '</p>' +
+            '<p class="cw-note">' + esc(t.address) + ': ' + esc(D.contact.address) + '</p>' +
             '</div>';
     }
 

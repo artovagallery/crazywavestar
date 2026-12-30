@@ -521,7 +521,7 @@
 .cw-qrside { display: flex; flex-direction: column; gap: 9px; }
 .cw-qrcap { margin: 0; font-size: 10.5px; line-height: 15px; color: #dbe8f6; }
 .cw-qrcap b { color: #fff; }
-.cw-gbtn { display: inline-flex; align-items: center; gap: 7px; padding: 7px 10px; border: 1px solid rgb(240 179 44 / 0.85); border-radius: 9px; background: rgb(255 255 255 / 0.07); color: #fff; font-size: 10px; letter-spacing: 0.12em; font-weight: 600; text-transform: uppercase; }
+.cw-gbtn { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; padding: 7px 10px; border: 1px solid rgb(240 179 44 / 0.85); border-radius: 9px; background: rgb(255 255 255 / 0.07); color: #fff; font-size: 10px; letter-spacing: 0.12em; font-weight: 600; text-transform: uppercase; }
 .cw-gico { width: 17px; height: 17px; border-radius: 50%; background: #f0b32c; color: #0f2c56; font-size: 10px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
 .cw-water--photo .cw-inner { display: flex; flex-direction: column; min-height: min(700px, calc(100dvh - 40px)); }
 @media (max-width: 420px) {
